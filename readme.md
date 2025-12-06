@@ -7,7 +7,7 @@
 git clone https://github.com/romich995/ave_technologies.git
 ```
 
-### Создаем папку data
+### Открываем папку проекта
 ```bash
 cd ./ave_technologies
 ```
